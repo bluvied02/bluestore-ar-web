@@ -1,0 +1,36 @@
+{
+  "name": "Blue Store · Tienda online",
+  "short_name": "Blue Store",
+  "description": "Pedí online y te lo llevamos: golosinas, bebidas, almacén, combos y más.",
+  "id": "./",
+  "start_url": "./",
+  "categories": [
+    "shopping",
+    "food"
+  ],
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b4fd6",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-adaptable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
